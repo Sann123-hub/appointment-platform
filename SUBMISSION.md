@@ -2,6 +2,7 @@
 
 **Project:** BookWell — service booking and appointment platform
 **Stack:** React (Vite) + Node/Express + MongoDB Atlas
+**Live:** https://appointment-booking-web-eight.vercel.app · **API:** https://appointment-booking-api-eight.vercel.app/api/health
 
 ## What was built
 
@@ -23,7 +24,7 @@ A booking platform with two separate experiences:
 
 ## Verification
 
-52 automated checks passed against the running API, including:
+52 automated checks passed locally, plus 29 more against the live deployment, including:
 
 - 5 simultaneous bookings of one slot → exactly one `201`, four `409`s
 - booking an already-taken slot → `409`; cancelling → slot free again → another customer books it

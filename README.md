@@ -15,8 +15,9 @@ code that can race.
 
 | | URL |
 |---|---|
-| Web app | _filled in after deployment_ |
-| API health | _filled in after deployment_ |
+| Web app | https://appointment-booking-web-eight.vercel.app |
+| API health | https://appointment-booking-api-eight.vercel.app/api/health |
+| Source | https://github.com/Sann123-hub/appointment-platform |
 
 ### Demo accounts
 
